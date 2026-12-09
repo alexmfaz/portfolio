@@ -1,7 +1,7 @@
 ---
 layout: project
 title: Torque Wrench Design
-description: Design for a Torque wrench to maximize deflection without material failure
+description: Design for a Torque wrench to maximize deflection without material failure. Worked Individually
 technologies:
   - Ansys Granta EdPack
   - Ansys Mechanical
@@ -10,7 +10,6 @@ featured: false   # change to true to always show this project on your home page
 image: /assets/images/new_mod_wrench_image.png
 imagealt: Design of a torque wrench with a 0.25 in by 0.85 in rectangular handle with a 0.45 in head holding a 0.375 in drive
 ---
-### Worked Individually
 
 ### Design Requirements
 - Deflection of at least 1 inch at the rated torque of 600 in-lbf
