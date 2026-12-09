@@ -10,10 +10,93 @@ featured: false   # change to true to always show this project on your home page
 image: /assets/images/new_mod_wrench_image.png
 imagealt: Design of a torque wrench with a 0.25 in by 0.85 in rectangular handle with a 0.45 in head holding a 0.375 in drive
 ---
+Design Requirements:
+- Deflection of at least 1 inch at the rated torque of 600 in-lbf
+- Safety factor of Xo = 2 for yield or brittle failure
+- Safety factor of XK = 2 for crack growth from an assumed crack of depth 0.04 inches
+- Fatigue stress safety factor of XS = 1.5
+- A material with low cost and good machinability
+- A material that is recyclable and corrosion resistant
+- Weight is not critical, but a lighter design is better
 
-Base Design and material
 
-Base Design hand calc results with code
+Base Design:
+![Base Design Sketch]({{ "/assets/images/base-design-scetch.png" | relative_url }}){: .inline-image-l}
+Non-ratcheting, 3/8 inch drive horizontally indicating torque wrench rated for 600 in-lbf.
+
+Geometry:
+- M = 600 in-lbf
+- L = 16 in
+- h = 0.45 in
+- b = 0.5 in
+
+Material: M42 Steel
+- E = 32e6 psi
+- ν = 0.29
+- σ<sub>ULT</sub> = 370e3 psi
+- K<sub>IC</sub> = 15e3 psi√in
+- Fatigue Strength for 1e5 cycles, R=-1 = 150e3
+- ρ = 0.29 kg/m<sup>3</sup>
+- cost = $6
+- Recyclable
+- Fresh Water Resistance = Acceptable
+- Machinability = Average
+
+Result from hand calculation of normal stress and deflection:
+
+-----BASELINE DESIGN-----<br>
+  h = 0.45 in, b = 0.50 in, a/h = 0.089<br>
+  Max normal stress = 35.56 ksi <br>
+  deflection = 0.421 in <br>
+  Xo = 10.41, XK = 1.06, XS = 4.22 <br>
+  weight = 1.04 lb, cost = $6.26<br>
+
+  This design fails the deflection, and safety factor against crack growth requirements.
+
+Code:
+```python
+import math
+
+'''
+BASELINE DESIGN
+'''
+M = 600
+cycles = 1e5
+L = 16 
+a = 0.04
+M = 600
+L = 16
+h = 0.45
+b = 0.5
+E = 32E6
+nu = 0.29
+sigma_yield = 370e3
+KIC = 15E3
+
+fatigue_strength = 150e3
+density = 0.29
+cost_per_lb = 6
+recyclable = 'yes'
+fresh_water_resistance = 'acceptible'
+machinability = 'average'
+
+
+P = M / L
+I = b * h**3 / 12
+sigma = M * (h / 2) / I
+delta = P * L**3 / (3 * E * I)
+K = 1.12 * sigma * math.sqrt(math.pi * a)
+weight = density * b * h * L
+
+print("-----BASELINE DESIGN-----")
+print(f"h = {h:.2f} in, b = {b:.2f} in, a/h = {a/h:.3f}")
+print(f"Max normal stress = {sigma/1000:.2f} ksi")
+print(f"deflection = {delta:.3f} in")
+print(f"Xo = {sigma_yield/sigma:.2f}, XK = {KIC/K:.2f}, XS = {fatigue_strength/sigma:.2f}")
+print(f"weight = {weight:.2f} lb, cost = ${weight*cost_per_lb:.2f}")
+```
+
+
 
 Base design fem results with images
 
