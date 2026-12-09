@@ -54,7 +54,14 @@ imagealt: Design of a torque wrench with a 0.25 in by 0.85 in rectangular handle
 
   This design fails the deflection, and safety factor against crack growth requirements.
 
-**Code:**
+### Assumptions and Methods
+- The wrench is modeled as a cantiler beam. Fixed at one end, loaded at the other.
+- The load acts 16 inches from the fixed end.
+- F = 1.12 for α ≤ 0.4
+- Small deformation & linear elastic material
+- Used σ = Mc/I, I = bh<sup>3</sup>/12, δ = PL<sup>3</sup>/(3EI)
+
+### Code
 ```python
 import math
 
@@ -222,7 +229,10 @@ print(f"deflection = {delta:.3f} in")
 print(f"Xo = {sigma_yield/sigma:.2f}, XK = {KIC/K:.2f}, XS = {fatigue_strength/sigma:.2f}")
 print(f"weight = {weight:.2f} lb, cost = ${weight*cost_per_lb:.2f}")
 ```
-Used iteration within code to find geometry that maximizes deflection while still meeting safety factor requirements. 
+### Design Justification
+- Used iteration within code to find geometry that maximizes deflection while still meeting safety factor requirements, and keeping α ≤ 0.4
+- D6AC steel was chosen because it combines a high yield strength with high enough fracture toughness and fatigue strength to meet desing requirements.
+- This design meets deflection and safety factor requirements.
 
 ## Results from FEM Analysis
 
@@ -240,9 +250,9 @@ The yellow tag and surfaces show the area set to 0 deflection. The red tag and s
 *Figure 9. Plot of deflection on new design.*
 
 ### Summary of FEM Results
-- Maximum Normal Stress: 79.26 ksi
-- Normal Stress from Probe: 65.22 ksi
-- Maximum Deflection: 1.585 in
+- Maximum Normal Stress: 79.26 ksi (17% higher than hand calculation)
+- Normal Stress from Probe: 65.22 ksi (3.7% lower than hand calculation)
+- Maximum Deflection: 1.585 in (0.6% lower than hand calculation)
 
 ### Weight, Cost, and Material Considerations
 - Weight: 1.12 lbs (from CAD volume)
