@@ -12,9 +12,9 @@ imagealt: Design of a torque wrench with a 0.25 in by 0.85 in rectangular handle
 ---
 ### Design Requirements
 - Deflection of at least 1 inch at the rated torque of 600 in-lbf
-- Safety factor of Xo = 2 for yield or brittle failure
-- Safety factor of XK = 2 for crack growth from an assumed crack of depth 0.04 inches
-- Fatigue stress safety factor of XS = 1.5
+- Safety factor of X<sub>o</sub> = 2 for yield or brittle failure
+- Safety factor of X<sub>K</sub> = 2 for crack growth from an assumed crack of depth 0.04 inches
+- Fatigue stress safety factor of X<sub>S</sub> = 1.5
 - A material with low cost and good machinability
 - A material that is recyclable and corrosion resistant
 - Weight is not critical, but a lighter design is better
