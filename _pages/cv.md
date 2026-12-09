@@ -1,7 +1,7 @@
 ---
 layout: cv
-title: Resume
-permalink: /resume/
+title: CV
+permalink: /cv/
 ---
 # Resume
 
