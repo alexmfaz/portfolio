@@ -10,7 +10,7 @@ featured: false   # change to true to always show this project on your home page
 image: /assets/images/new_mod_wrench_image.png
 imagealt: Design of a torque wrench with a 0.25 in by 0.85 in rectangular handle with a 0.45 in head holding a 0.375 in drive
 ---
-Design Requirements:
+**Design Requirements:**
 - Deflection of at least 1 inch at the rated torque of 600 in-lbf
 - Safety factor of Xo = 2 for yield or brittle failure
 - Safety factor of XK = 2 for crack growth from an assumed crack of depth 0.04 inches
@@ -20,9 +20,9 @@ Design Requirements:
 - Weight is not critical, but a lighter design is better
 
 
-Base Design:
-![Base Design Sketch]({{ "/assets/images/base-design-scetch.png" | relative_url }}){: .inline-image-l}
-Non-ratcheting, 3/8 inch drive horizontally indicating torque wrench rated for 600 in-lbf.
+**Base Design:**
+![Base Design Sketch]({{ "/assets/images/Base-design-scetch.png" | relative_url }})
+*Figure 1. Geometry of Non-ratcheting, 3/8 inch drive horizontally indicating torque wrench rated for 600 in-lbf.*
 
 Geometry:
 - M = 600 in-lbf
@@ -42,7 +42,7 @@ Material: M42 Steel
 - Fresh Water Resistance = Acceptable
 - Machinability = Average
 
-Result from hand calculation of normal stress and deflection:
+**Result from hand calculation of normal stress and deflection:**
 
 -----BASELINE DESIGN-----<br>
   h = 0.45 in, b = 0.50 in, a/h = 0.089<br>
@@ -96,15 +96,26 @@ print(f"Xo = {sigma_yield/sigma:.2f}, XK = {KIC/K:.2f}, XS = {fatigue_strength/s
 print(f"weight = {weight:.2f} lb, cost = ${weight*cost_per_lb:.2f}")
 ```
 
+**Results from FEM Analysis:**<br>
+Normal Stress
+![Base design FEM normal stress]({{ "/assets/images/Base-design-stress-numbers-max-probe.png" | relative_url }})
+*Figure 3. Normal stress in base design from FEM anaylsis*
+- Maxiumum Normal Stress: 67.13 ksi
+- Normal Stress on Handle from Probe: 35.33 ksi
 
+Deflection
+![Base Design FEM deflection]({{ "/assets/images/Base-Design-deflection-Numbers-Max.png" | relative_url }})
+*Figure 3. Deflection of base design from FEM analysis*
+- Maximum Deflection: 0.467 in (at point of application of the load)
 
-Base design fem results with images
+Question 1:<br>
+  The FEM and hand calculated maximum normal stresses differ greatly, with the FEM results being about 90% larger. This is because the FEM analysis models the drive and its connection to the handle, while the hand calculations approximate the object as a uniform beam. The connection between drive and handle creates a stress concertration where the magnitude exceeds the result of the hand calculations. When using the probe tool on the area of the handle under the drive, the normal stress is much closer to the calculated value (35.33 ksi with the probe, 35.56 ksi from hand calculation). 
 
-Question 5.1.2.1
+Question 2:<br>
+  The FEM and hand calculated deflection are similar. They differ by about 10%, which is much less than the difference for normal stress. The difference comes because the hand calculations used an approximation of the wrench as a cantilever beam with a fixed connection at one end. The simulated object has difference geometry and boundary conditions. It models deflection from shear stress, and deflection due to the drive.
 
-Question 5.1.2.2
-
-new design cad model images
+**New Design**<br>
+CAD Model:
 
 Material used
 
