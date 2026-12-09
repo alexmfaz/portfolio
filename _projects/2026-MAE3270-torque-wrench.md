@@ -1,13 +1,14 @@
 ---
 layout: project
-title: Spaceship Design
-description: Just a spaceship that I designed
+title: Torque Wrench Design
+description: Design for a Torque wrench to maximize deflection without material failure
 technologies:
-  - SolidWorks
-  - Machining
+  - Granta EdPack
+  - Ansys Mechanical
+  - Ansys SpaceClaim
 featured: false   # change to true to always show this project on your home page
-image: /assets/images/spaceship-design.jpg
-imagealt: Illustration of a boxy, faceted spacecraft with glowing blue thrusters and portholes, drifting past two moons
+image: /assets/images/new_mod_wrench_image.png
+imagealt: Design of a torque wrench with a 0.25 in by 0.85 in rectangular handle with a 0.45 in head holding a 0.375 in drive
 ---
 
 > 📄 **Example page.** Replace all of it with your own project. The Latin text below is

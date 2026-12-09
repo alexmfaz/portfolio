@@ -5,6 +5,4 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+My name is Alex Fazler, I am a civil engineering student at Cornell University with an expected graduation in May 2028. I am interested in structural and transportation engineering. I am searching for a summer internship.

@@ -1,11 +1,11 @@
 ---
 layout: cv
-title: CV
-permalink: /cv/
+title: Resume
+permalink: /resume/
 ---
-# Curriculum Vitae
+# Resume
 
-[Download my CV]({{ "/assets/CV.pdf" | relative_url }}) in PDF format.
+[Download my CV]({{ "/assets/Git_Fazler_resime.pdf" | relative_url }}) in PDF format.
 
 
 ---
