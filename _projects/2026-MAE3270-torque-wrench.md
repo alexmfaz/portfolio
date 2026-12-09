@@ -11,10 +11,27 @@ image: /assets/images/new_mod_wrench_image.png
 imagealt: Design of a torque wrench with a 0.25 in by 0.85 in rectangular handle with a 0.45 in head holding a 0.375 in drive
 ---
 
-> 📄 **Example page.** Replace all of it with your own project. The Latin text below is
-> filler, here to show what a finished page looks like.
+Base Design and material
 
-In 2021, NASA asked me to design a spaceship...Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut nec accumsan leo. Pellentesque ornare orci enim, vitae vestibulum nibh rutrum in. Donec pharetra risus nec ipsum fringilla, et mattis tortor auctor. Duis tortor ante, posuere ut odio a, scelerisque interdum purus. Aenean faucibus luctus est, sed bibendum tellus. Nulla et magna urna. Morbi a ipsum sollicitudin, rhoncus risus volutpat, ultricies nunc. Quisque mollis finibus ante id imperdiet. Quisque vehicula elit sit amet felis facilisis fermentum.
+Base Design hand calc results with code
 
-Aenean tincidunt aliquam arcu, in euismod dui dapibus eu. In placerat, mi et ultrices consequat, quam ligula cursus mauris, in semper neque nibh at est. Maecenas hendrerit dignissim porta. Phasellus nec fringilla dolor. Etiam efficitur nisi sit amet velit pharetra feugiat. Etiam ultrices turpis at leo semper, eleifend scelerisque neque malesuada. Aliquam molestie congue rhoncus. Donec blandit neque dolor, nec tristique mi pretium ac. Mauris tincidunt ullamcorper magna, nec pellentesque mi sagittis quis.
+Base design fem results with images
 
+Question 5.1.2.1
+
+Question 5.1.2.2
+
+new design cad model images
+
+Material used
+
+Diagram of boundary conditions
+
+Contor plot of max normal stress
+
+Summarize FEM results
+
+Give weight in lb, cost in USD and summarize recyclability, machinability and corrosion
+resistance of your design
+
+5.2.2 Reflection
