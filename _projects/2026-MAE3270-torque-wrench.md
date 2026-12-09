@@ -10,6 +10,8 @@ featured: false   # change to true to always show this project on your home page
 image: /assets/images/new_mod_wrench_image.png
 imagealt: Design of a torque wrench with a 0.25 in by 0.85 in rectangular handle with a 0.45 in head holding a 0.375 in drive
 ---
+### Worked Individually
+
 ### Design Requirements
 - Deflection of at least 1 inch at the rated torque of 600 in-lbf
 - Safety factor of X<sub>o</sub> = 2 for yield or brittle failure
@@ -55,7 +57,7 @@ imagealt: Design of a torque wrench with a 0.25 in by 0.85 in rectangular handle
   This design fails the deflection, and safety factor against crack growth requirements.
 
 ### Assumptions and Methods
-- The wrench is modeled as a cantiler beam. Fixed at one end, loaded at the other.
+- The wrench is modeled as a cantilever beam. Fixed at one end, loaded at the other.
 - The load acts 16 inches from the fixed end.
 - F = 1.12 for α ≤ 0.4
 - Small deformation & linear elastic material
@@ -231,7 +233,7 @@ print(f"weight = {weight:.2f} lb, cost = ${weight*cost_per_lb:.2f}")
 ```
 ### Design Justification
 - Used iteration within code to find geometry that maximizes deflection while still meeting safety factor requirements, and keeping α ≤ 0.4
-- D6AC steel was chosen because it combines a high yield strength with high enough fracture toughness and fatigue strength to meet desing requirements.
+- D6AC steel was chosen because it combines a high yield strength with high enough fracture toughness and fatigue strength to meet design requirements.
 - This design meets deflection and safety factor requirements.
 
 ## Results from FEM Analysis
