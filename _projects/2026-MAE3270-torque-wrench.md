@@ -3,7 +3,7 @@ layout: project
 title: Torque Wrench Design
 description: Design for a Torque wrench to maximize deflection without material failure
 technologies:
-  - Granta EdPack
+  - Ansys Granta EdPack
   - Ansys Mechanical
   - Ansys SpaceClaim
 featured: false   # change to true to always show this project on your home page
@@ -110,10 +110,10 @@ print(f"weight = {weight:.2f} lb, cost = ${weight*cost_per_lb:.2f}")
 *Figure 3. Deflection of base design from FEM analysis*
 - Maximum Deflection: 0.467 in (at point of application of the load)
 
-### Question 1:<br>
+### Question 1: Normal Stress
   The FEM and hand calculated maximum normal stresses differ greatly, with the FEM results being about 90% larger. This is because the FEM analysis models the drive and its connection to the handle, while the hand calculations approximate the object as a uniform beam. The connection between drive and handle creates a stress concertration where the magnitude exceeds the result of the hand calculations. When using the probe tool on the area of the handle under the drive, the normal stress is much closer to the calculated value (35.33 ksi with the probe, 35.56 ksi from hand calculation). 
 
-### Question 2:<br>
+### Question 2: Displacement
   The FEM and hand calculated deflection are similar. They differ by about 10%, which is much less than the difference for normal stress. The difference comes because the hand calculations used an approximation of the wrench as a cantilever beam with a fixed connection at one end. The simulated object has difference geometry and boundary conditions. It models deflection from shear stress, and deflection due to the drive.
 <br>
 <br>
@@ -171,10 +171,14 @@ The yellow tag and surfaces show the area set to 0 deflection. The red tag and s
 
 # Reflection
 
-### Question 1:
+### Question 1: Other Factors to Consider
+One other factor to consider is that a usable tool requires a handle with adequate grip. This creates more manufacturing time, and there could be reactions between the metal and grip depending on material used. Adding a handle will also raise the price and time to manufacture. Another factor to consider is general aesthetics. The tool must look like it belongs in a hardware store in order for it to sell well. This means the color and packaging must also be taken into consideration.
 
-### Question 2:
+### Question 2: Additional Information Needed
+Additional information to address these other factors could include things like common materials used for tool grips, and their material properties. This will make it easier to select a material for the handle that provides grip and will not react with the metal. Information about which colors and shapes are commonly used for tools and their packaging will also be useful to determine how to design the handle and the tool's package. 
 
-### Question 3: 
+### Question 3: How to Acquire this Information
+Excluding google and AI, material information can be acquired through databases like Ansys Granta. Experimental data could also be useful for machining and reaction information. Market research studies can provide insight on consumer behavior regarding aesthetics.
 
-### Question 4:
+### Question 4: Engineers and Lifelong Learning
+Lifelong learning is essential for engineers because technology is always changing and improving. Designing something that is already obsolete due to technological advancements the engineer was not aware of is a [bad thing]. Being knowledgeable about the newest [technologies] is important for creating designs relevant to [society]. I envision myself committing to lifelong learning through things like seminars and conventions throughout my career, asking questions to mentors and other professionals, and taking on projects outside of my comfort zone. 
