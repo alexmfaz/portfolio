@@ -138,26 +138,43 @@ print(f"weight = {weight:.2f} lb, cost = ${weight*cost_per_lb:.2f}")
 - Fatigue Strength for 1e5 cycles, R=-1 = 122e3
 - ρ = 0.282 kg/m<sup>3</sup>
 - cost = $0.92 per lb
-- Recyclable
-- Fresh Water Resistance = Acceptable
-- Machinability = 30 sfm
+
+## Results from FEM Analysis
 
 ### Diagram of Boundary Conditions for FEM Model:
 ![New Design FEM boundary conditions]({{ "/assets/images/new-design-displacement-force-condition.png" | relative_url }})
 *Figure 7. Boundary Conditions on new design FEM model*<br>
 The yellow tag and surfaces show the area set to 0 deflection. The red tag and surface shows the location of load application.
 
-## Results from FEM Analysis
-![New Design FEM boundary conditions]({{ "/assets/images/new-design-displacement-force-condition.png" | relative_url }})
-
 ### Normal Stress
-![New Design FEM boundary conditions]({{ "/assets/images/new-design-displacement-force-condition.png" | relative_url }})
+![New Design FEM Normal Stress]({{ "/assets/images/new-design-stress-numbers-min-max-probe.png" | relative_url }})
+*Figure 8. Contor plot of normal stress on new design*
 
 ### Deflection
+![New Design FEM Displacement]({{ "/assets/images/new-design-deflection-min-max-numbers.png" | relative_url }})
+*Figure 9. Plot of deflection on new design*
 
-Summarize FEM results
+### Summary of FEM Results
+- Maximum Normal Stress: 79.26 ksi
+- Normal Stress from Probe: 65.22 ksi
+- Maximum Deflection: 1.585 in
 
-Give weight in lb, cost in USD and summarize recyclability, machinability and corrosion
-resistance of your design
+### Weight, Cost, and Material Considerations
+- Weight: 0.96 lbs
+- Cost: $0.88
+- Recyclable
+- Fresh Water Resistance = Acceptable
+- Machinability = 30 sfm
+<br>
+<br>
+<br>
 
-5.2.2 Reflection
+# Reflection
+
+### Question 1:
+
+### Question 2:
+
+### Question 3: 
+
+### Question 4:
